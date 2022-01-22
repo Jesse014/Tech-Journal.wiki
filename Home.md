@@ -2,5 +2,7 @@
 ## Course Journal
 * [[NET-150-02]]
 
+
 ***
 
+# Topics
