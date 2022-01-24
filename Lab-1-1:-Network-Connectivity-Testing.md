@@ -2,6 +2,7 @@ In this lab, I input numerous commands into Command Prompt and documented their 
 
 Helpful commands: 
 * [[ipconfig]]
+* [[ipconfig/all]]
 * [[ping]] 
 * [[tracert]]
 * [[nslookup]]
