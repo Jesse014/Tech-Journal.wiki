@@ -1,0 +1,4 @@
+* [[ipconfig]]
+* [[ping]]
+* [[tracert]]
+* [[nslookup]]
