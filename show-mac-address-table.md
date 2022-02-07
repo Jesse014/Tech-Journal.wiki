@@ -1,0 +1,1 @@
+This command can be used in packet tracer on a switch to show the table configuration for MAC addresses and ports. 
