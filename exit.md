@@ -1,0 +1,1 @@
+This command can be used to exit advanced admin mode and return to basic admin mode on a switch's CLI in packet tracer. 
