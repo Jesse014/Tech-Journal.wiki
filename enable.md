@@ -1,0 +1,1 @@
+This command can be used in packet tracer to enter admin mode on a switch. 
