@@ -1,0 +1,1 @@
+The arp -a command can be used in packet tracer to show output entries.
