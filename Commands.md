@@ -3,3 +3,7 @@
 * [[ping]]
 * [[tracert]]
 * [[nslookup]]
+* [[arp -a]]
+* [[enable]]
+* [[show mac-address-table]]
+* [[exit]]
