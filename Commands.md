@@ -7,3 +7,4 @@
 * [[enable]]
 * [[show mac-address-table]]
 * [[exit]]
+* [[ip neigh flush all]]
