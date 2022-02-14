@@ -1,0 +1,1 @@
+This command can be used to flush out the ARP cache in a terminal window. 
