@@ -8,4 +8,4 @@
 * [[show mac-address-table]]
 * [[exit]]
 * [[ip neigh flush all]]
-* [[sudo iwlist wlan0 scanning |more]]
+* [[sudo iwlist wlan0 scanning]]
