@@ -1,0 +1,5 @@
+In this lab, I set up a WLAN in Packet Tracer and connected three laptops to a WiFi network. 
+
+***
+
+To configure the wireless router, I went under the GUI tab and set the static IP. For the network setup, I set the IP address to the wireless LAN address and enabled the DHCP server. I created my wireless network and called it "coolnetworkname," with the password "funkygummybears." I changed the security from Disabled to WPA2 Personal. To configure the laptops for wireless connectivity, I created a new profile and named it Wireless Access. Under Advanced Setup, I entered in the name of my network. Under Wireless Security, I set it to WPA2 Personal. I then entered my password and connected to the network. I connected the other two laptops the same way. Finally, to connect the wired router to the wireless router I used a crossover cable, and then connected the web server to the wired router with another crossover cable. Finally I connected to the webserver on each of the laptops. 
